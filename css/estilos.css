@@ -1,0 +1,673 @@
+/* =====================================
+   SISTEMA DE COMPENDIO ACADÉMICO UNFV
+   DISEÑO INSTITUCIONAL MEJORADO
+===================================== */
+
+
+/* GENERAL */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    font-family:'Segoe UI', Arial, sans-serif;
+
+    background:#f8f8f8;
+
+    color:#333;
+
+}
+
+
+
+/* =====================================
+        BARRA SUPERIOR
+===================================== */
+
+
+body::before{
+
+    content:"";
+
+    display:block;
+
+    height:8px;
+
+    background:#E87500;
+
+}
+
+
+
+/* =====================================
+        HEADER
+===================================== */
+
+
+.hero{
+
+    background:white;
+
+    text-align:center;
+
+    padding:70px 20px 60px;
+
+}
+
+
+
+.logo{
+
+    width:170px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.hero h1{
+
+    font-size:45px;
+
+    font-weight:800;
+
+    color:#222;
+
+    letter-spacing:.5px;
+
+    margin-bottom:18px;
+
+}
+
+
+
+.hero p{
+
+    max-width:850px;
+
+    margin:auto;
+
+    color:#666;
+
+    font-size:19px;
+
+    line-height:1.7;
+
+}
+
+
+
+button{
+
+    margin-top:35px;
+
+    padding:16px 45px;
+
+    background:#E87500;
+
+    border:none;
+
+    border-radius:30px;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+button:hover{
+
+    background:#c75f00;
+
+    transform:translateY(-3px);
+
+}
+
+
+
+
+
+/* =====================================
+        MENU
+===================================== */
+
+
+.menu{
+
+    background:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:50px;
+
+    padding:20px;
+
+    border-top:1px solid #eee;
+
+    border-bottom:1px solid #ddd;
+
+}
+
+
+
+.menu a{
+
+    text-decoration:none;
+
+    color:#333;
+
+    font-size:17px;
+
+    font-weight:600;
+
+}
+
+
+
+.menu a:hover{
+
+    color:#E87500;
+
+}
+
+
+
+
+
+/* =====================================
+        SECCIONES
+===================================== */
+
+
+section{
+
+    padding:70px 40px;
+
+}
+
+
+
+h2{
+
+    text-align:center;
+
+    font-size:34px;
+
+    color:#222;
+
+    margin-bottom:45px;
+
+}
+
+
+
+h2::after{
+
+    content:"";
+
+    display:block;
+
+    width:90px;
+
+    height:4px;
+
+    background:#E87500;
+
+    margin:15px auto;
+
+}
+
+
+
+
+
+/* =====================================
+        DESCRIPCIÓN
+===================================== */
+
+
+.descripcion{
+
+    max-width:950px;
+
+    margin:auto;
+
+    text-align:center;
+
+    font-size:18px;
+
+    line-height:2;
+
+    color:#555;
+
+}
+
+
+
+
+
+/* =====================================
+        TARJETAS PROCESOS
+===================================== */
+
+
+.contenedor{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,360px);
+
+    justify-content:center;
+
+    gap:45px;
+
+}
+
+
+
+.tarjeta{
+
+    background:white;
+
+    min-height:340px;
+
+    padding:45px 35px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    border-top:7px solid #E87500;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+    transition:.3s;
+
+}
+
+
+
+.tarjeta:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.18);
+
+}
+
+
+
+.tarjeta h3{
+
+    color:#E87500;
+
+    font-size:26px;
+
+    margin-bottom:25px;
+
+}
+
+
+
+.tarjeta p{
+
+    font-size:17px;
+
+    line-height:1.8;
+
+    color:#555;
+
+}
+
+
+
+.tarjeta a{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:13px 35px;
+
+    border-radius:30px;
+
+    background:#E87500;
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+
+
+.tarjeta a:hover{
+
+    background:#c75f00;
+
+}
+
+
+
+
+
+/* =====================================
+        NUEVA SECCIÓN INFORMATIVA
+===================================== */
+
+
+.info{
+
+    background:white;
+
+}
+
+
+
+.info-contenedor{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:35px;
+
+    flex-wrap:wrap;
+
+}
+
+
+
+.info-card{
+
+    width:280px;
+
+    background:#fff;
+
+    padding:30px;
+
+    text-align:center;
+
+    border-radius:18px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.1);
+
+}
+
+
+
+.info-card h3{
+
+    color:#E87500;
+
+    margin-bottom:15px;
+
+}
+
+
+
+
+
+/* =====================================
+        FOOTER
+===================================== */
+
+
+footer{
+
+    background:#222;
+
+    color:white;
+
+    text-align:center;
+
+    padding:35px;
+
+    line-height:2;
+
+}
+
+
+
+
+
+/* RESPONSIVE */
+
+
+@media(max-width:1200px){
+
+
+.contenedor{
+
+grid-template-columns:repeat(2,360px);
+
+}
+
+
+}
+
+
+
+@media(max-width:750px){
+
+
+.hero h1{
+
+font-size:32px;
+
+}
+
+
+.menu{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+
+.contenedor{
+
+grid-template-columns:1fr;
+
+}
+
+
+.tarjeta{
+
+width:90%;
+
+margin:auto;
+
+}
+
+
+}
+
+/* =========================
+   FLUJOS DE PROCESOS
+========================= */
+
+
+.flujo{
+
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+gap:20px;
+
+
+}
+
+
+
+.flujo div:not(.flecha){
+
+
+background:white;
+
+width:350px;
+
+padding:25px;
+
+text-align:center;
+
+border-radius:15px;
+
+border-left:7px solid #E87500;
+
+box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+font-size:18px;
+
+font-weight:600;
+
+
+}
+
+
+
+.flecha{
+
+
+color:#E87500;
+
+font-size:35px;
+
+
+}
+/* =========================
+   INFORMACIÓN DINÁMICA
+========================= */
+
+
+.detalle{
+
+
+max-width:900px;
+
+margin:50px auto 0;
+
+background:white;
+
+padding:40px;
+
+border-radius:20px;
+
+border-left:8px solid #E87500;
+
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+
+}
+
+
+
+.detalle h2{
+
+
+text-align:left;
+
+color:#E87500;
+
+margin-bottom:20px;
+
+
+}
+
+
+
+.detalle h3{
+
+
+margin-top:20px;
+
+color:#333;
+
+
+}
+
+
+
+.detalle p{
+
+
+font-size:17px;
+
+line-height:1.8;
+
+color:#555;
+
+
+}
+
+
+
+.detalle ul{
+
+
+margin-top:20px;
+
+line-height:2;
+
+padding-left:25px;
+
+
+}
+
+
+
+.tarjeta button{
+
+
+margin-top:25px;
+
+padding:12px 30px;
+
+background:#E87500;
+
+color:white;
+
+border:none;
+
+border-radius:25px;
+
+cursor:pointer;
+
+font-weight:600;
+
+
+}
+
+
+
+.tarjeta button:hover{
+
+
+background:#c75f00;
+
+
+}
