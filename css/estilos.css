@@ -1,609 +1,34 @@
 /* =====================================
    SISTEMA DE COMPENDIO ACADÉMICO UNFV
-   DISEÑO INSTITUCIONAL MEJORADO
+   DISEÑO INSTITUCIONAL
 ===================================== */
 
 
-/* GENERAL */
+/* =========================
+   CONFIGURACIÓN GENERAL
+========================= */
+
 
 *{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
 }
+
 
 
 body{
 
-    font-family:'Segoe UI', Arial, sans-serif;
 
-    background:#f8f8f8;
+font-family:'Segoe UI', Arial, sans-serif;
 
-    color:#333;
 
-}
+background:#f7f7f7;
 
-
-
-/* =====================================
-        BARRA SUPERIOR
-===================================== */
-
-
-body::before{
-
-    content:"";
-
-    display:block;
-
-    height:8px;
-
-    background:#E87500;
-
-}
-
-
-
-/* =====================================
-        HEADER
-===================================== */
-
-
-.hero{
-
-    background:white;
-
-    text-align:center;
-
-    padding:70px 20px 60px;
-
-}
-
-
-
-.logo{
-
-    width:170px;
-
-    margin-bottom:25px;
-
-}
-
-
-
-.hero h1{
-
-    font-size:45px;
-
-    font-weight:800;
-
-    color:#222;
-
-    letter-spacing:.5px;
-
-    margin-bottom:18px;
-
-}
-
-
-
-.hero p{
-
-    max-width:850px;
-
-    margin:auto;
-
-    color:#666;
-
-    font-size:19px;
-
-    line-height:1.7;
-
-}
-
-
-
-button{
-
-    margin-top:35px;
-
-    padding:16px 45px;
-
-    background:#E87500;
-
-    border:none;
-
-    border-radius:30px;
-
-    color:white;
-
-    font-size:16px;
-
-    font-weight:600;
-
-    cursor:pointer;
-
-    transition:.3s;
-
-}
-
-
-
-button:hover{
-
-    background:#c75f00;
-
-    transform:translateY(-3px);
-
-}
-
-
-
-
-
-/* =====================================
-        MENU
-===================================== */
-
-
-.menu{
-
-    background:white;
-
-    display:flex;
-
-    justify-content:center;
-
-    gap:50px;
-
-    padding:20px;
-
-    border-top:1px solid #eee;
-
-    border-bottom:1px solid #ddd;
-
-}
-
-
-
-.menu a{
-
-    text-decoration:none;
-
-    color:#333;
-
-    font-size:17px;
-
-    font-weight:600;
-
-}
-
-
-
-.menu a:hover{
-
-    color:#E87500;
-
-}
-
-
-
-
-
-/* =====================================
-        SECCIONES
-===================================== */
-
-
-section{
-
-    padding:70px 40px;
-
-}
-
-
-
-h2{
-
-    text-align:center;
-
-    font-size:34px;
-
-    color:#222;
-
-    margin-bottom:45px;
-
-}
-
-
-
-h2::after{
-
-    content:"";
-
-    display:block;
-
-    width:90px;
-
-    height:4px;
-
-    background:#E87500;
-
-    margin:15px auto;
-
-}
-
-
-
-
-
-/* =====================================
-        DESCRIPCIÓN
-===================================== */
-
-
-.descripcion{
-
-    max-width:950px;
-
-    margin:auto;
-
-    text-align:center;
-
-    font-size:18px;
-
-    line-height:2;
-
-    color:#555;
-
-}
-
-
-
-
-
-/* =====================================
-        TARJETAS PROCESOS
-===================================== */
-
-
-.contenedor{
-
-    display:grid;
-
-    grid-template-columns:repeat(3,360px);
-
-    justify-content:center;
-
-    gap:45px;
-
-}
-
-
-
-.tarjeta{
-
-    background:white;
-
-    min-height:340px;
-
-    padding:45px 35px;
-
-    border-radius:20px;
-
-    text-align:center;
-
-    border-top:7px solid #E87500;
-
-    box-shadow:0 10px 25px rgba(0,0,0,.12);
-
-    transition:.3s;
-
-}
-
-
-
-.tarjeta:hover{
-
-    transform:translateY(-12px);
-
-    box-shadow:0 15px 35px rgba(0,0,0,.18);
-
-}
-
-
-
-.tarjeta h3{
-
-    color:#E87500;
-
-    font-size:26px;
-
-    margin-bottom:25px;
-
-}
-
-
-
-.tarjeta p{
-
-    font-size:17px;
-
-    line-height:1.8;
-
-    color:#555;
-
-}
-
-
-
-.tarjeta a{
-
-    display:inline-block;
-
-    margin-top:30px;
-
-    padding:13px 35px;
-
-    border-radius:30px;
-
-    background:#E87500;
-
-    color:white;
-
-    text-decoration:none;
-
-    font-weight:600;
-
-}
-
-
-
-.tarjeta a:hover{
-
-    background:#c75f00;
-
-}
-
-
-
-
-
-/* =====================================
-        NUEVA SECCIÓN INFORMATIVA
-===================================== */
-
-
-.info{
-
-    background:white;
-
-}
-
-
-
-.info-contenedor{
-
-    display:flex;
-
-    justify-content:center;
-
-    gap:35px;
-
-    flex-wrap:wrap;
-
-}
-
-
-
-.info-card{
-
-    width:280px;
-
-    background:#fff;
-
-    padding:30px;
-
-    text-align:center;
-
-    border-radius:18px;
-
-    box-shadow:0 8px 20px rgba(0,0,0,.1);
-
-}
-
-
-
-.info-card h3{
-
-    color:#E87500;
-
-    margin-bottom:15px;
-
-}
-
-
-
-
-
-/* =====================================
-        FOOTER
-===================================== */
-
-
-footer{
-
-    background:#222;
-
-    color:white;
-
-    text-align:center;
-
-    padding:35px;
-
-    line-height:2;
-
-}
-
-
-
-
-
-/* RESPONSIVE */
-
-
-@media(max-width:1200px){
-
-
-.contenedor{
-
-grid-template-columns:repeat(2,360px);
-
-}
-
-
-}
-
-
-
-@media(max-width:750px){
-
-
-.hero h1{
-
-font-size:32px;
-
-}
-
-
-.menu{
-
-flex-direction:column;
-
-align-items:center;
-
-}
-
-
-.contenedor{
-
-grid-template-columns:1fr;
-
-}
-
-
-.tarjeta{
-
-width:90%;
-
-margin:auto;
-
-}
-
-
-}
-
-/* =========================
-   FLUJOS DE PROCESOS
-========================= */
-
-
-.flujo{
-
-
-display:flex;
-
-flex-direction:column;
-
-align-items:center;
-
-gap:20px;
-
-
-}
-
-
-
-.flujo div:not(.flecha){
-
-
-background:white;
-
-width:350px;
-
-padding:25px;
-
-text-align:center;
-
-border-radius:15px;
-
-border-left:7px solid #E87500;
-
-box-shadow:0 8px 20px rgba(0,0,0,.12);
-
-font-size:18px;
-
-font-weight:600;
-
-
-}
-
-
-
-.flecha{
-
-
-color:#E87500;
-
-font-size:35px;
-
-
-}
-/* =========================
-   INFORMACIÓN DINÁMICA
-========================= */
-
-
-.detalle{
-
-
-max-width:900px;
-
-margin:50px auto 0;
-
-background:white;
-
-padding:40px;
-
-border-radius:20px;
-
-border-left:8px solid #E87500;
-
-box-shadow:0 10px 25px rgba(0,0,0,.12);
-
-
-}
-
-
-
-.detalle h2{
-
-
-text-align:left;
-
-color:#E87500;
-
-margin-bottom:20px;
-
-
-}
-
-
-
-.detalle h3{
-
-
-margin-top:20px;
 
 color:#333;
 
@@ -612,55 +37,485 @@ color:#333;
 
 
 
-.detalle p{
+body::before{
+
+
+content:"";
+
+
+display:block;
+
+
+height:8px;
+
+
+background:#E87500;
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+        HEADER
+========================= */
+
+
+.hero{
+
+
+background:white;
+
+
+text-align:center;
+
+
+padding:55px 20px;
+
+
+}
+
+
+
+
+.logo{
+
+
+width:140px;
+
+
+margin-bottom:20px;
+
+
+}
+
+
+
+
+
+.hero h1{
+
+
+font-size:40px;
+
+
+font-weight:800;
+
+
+color:#222;
+
+
+margin-bottom:15px;
+
+
+}
+
+
+
+
+
+.hero p{
+
+
+max-width:850px;
+
+
+margin:auto;
 
 
 font-size:17px;
 
+
 line-height:1.8;
+
+
+color:#666;
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+        MENU
+========================= */
+
+
+.menu{
+
+
+background:white;
+
+
+display:flex;
+
+
+justify-content:center;
+
+
+gap:45px;
+
+
+padding:18px;
+
+
+border-top:1px solid #eee;
+
+
+border-bottom:1px solid #ddd;
+
+
+}
+
+
+
+
+
+.menu a{
+
+
+text-decoration:none;
+
+
+color:#333;
+
+
+font-size:16px;
+
+
+font-weight:600;
+
+
+}
+
+
+
+
+
+.menu a:hover{
+
+
+color:#E87500;
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+        SECCIONES
+========================= */
+
+
+section{
+
+
+padding:60px 40px;
+
+
+}
+
+
+
+
+
+h2{
+
+
+text-align:center;
+
+
+font-size:32px;
+
+
+color:#222;
+
+
+margin-bottom:35px;
+
+
+}
+
+
+
+
+
+h2::after{
+
+
+content:"";
+
+
+display:block;
+
+
+width:80px;
+
+
+height:4px;
+
+
+background:#E87500;
+
+
+margin:15px auto;
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+        DESCRIPCIÓN
+========================= */
+
+
+.descripcion{
+
+
+max-width:900px;
+
+
+margin:auto;
+
+
+text-align:center;
+
+
+font-size:17px;
+
+
+line-height:1.9;
+
 
 color:#555;
 
 
 }
+/* =========================
+        TARJETAS PRINCIPALES
+========================= */
+
+
+.contenedor{
+
+
+display:grid;
+
+
+grid-template-columns:repeat(3,320px);
+
+
+justify-content:center;
+
+
+gap:35px;
+
+
+}
 
 
 
-.detalle ul{
+
+.tarjeta{
+
+
+background:white;
+
+
+min-height:280px;
+
+
+padding:35px 25px;
+
+
+border-radius:18px;
+
+
+text-align:center;
+
+
+border-top:6px solid #E87500;
+
+
+box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+
+transition:.3s;
+
+
+}
+
+
+
+
+.tarjeta:hover{
+
+
+transform:translateY(-8px);
+
+
+box-shadow:0 15px 30px rgba(0,0,0,.16);
+
+
+}
+
+
+
+
+
+.tarjeta h3{
+
+
+color:#E87500;
+
+
+font-size:22px;
+
+
+margin-bottom:18px;
+
+
+line-height:1.3;
+
+
+}
+
+
+
+
+
+.tarjeta p{
+
+
+font-size:15px;
+
+
+line-height:1.7;
+
+
+color:#555;
+
+
+min-height:65px;
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+        BOTONES
+========================= */
+
+
+.tarjeta a{
+
+
+display:inline-block;
 
 
 margin-top:20px;
 
-line-height:2;
 
-padding-left:25px;
+padding:11px 30px;
+
+
+border-radius:25px;
+
+
+background:#E87500;
+
+
+color:white;
+
+
+text-decoration:none;
+
+
+font-size:14px;
+
+
+font-weight:600;
+
+
+transition:.3s;
 
 
 }
+
+
+
+
+
+.tarjeta a:hover{
+
+
+background:#c75f00;
+
+
+transform:scale(1.05);
+
+
+}
+
+
 
 
 
 .tarjeta button{
 
 
-margin-top:25px;
+margin-top:20px;
 
-padding:12px 30px;
+
+padding:11px 30px;
+
 
 background:#E87500;
 
+
 color:white;
+
 
 border:none;
 
+
 border-radius:25px;
 
-cursor:pointer;
+
+font-size:14px;
+
 
 font-weight:600;
 
 
+cursor:pointer;
+
+
 }
+
+
 
 
 
@@ -671,3 +526,669 @@ background:#c75f00;
 
 
 }
+
+
+
+
+
+
+
+/* =========================
+        OBJETIVO DEL SISTEMA
+========================= */
+
+
+.info{
+
+
+background:white;
+
+
+padding:60px 40px;
+
+
+}
+
+
+
+
+.info-contenedor{
+
+
+display:flex;
+
+
+justify-content:center;
+
+
+align-items:stretch;
+
+
+gap:30px;
+
+
+flex-wrap:wrap;
+
+
+margin-top:30px;
+
+
+}
+
+
+
+
+
+.info-card{
+
+
+width:280px;
+
+
+background:white;
+
+
+padding:30px 25px;
+
+
+text-align:center;
+
+
+border-radius:18px;
+
+
+border-top:5px solid #E87500;
+
+
+box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+
+transition:.3s;
+
+
+}
+
+
+
+
+
+.info-card:hover{
+
+
+transform:translateY(-6px);
+
+
+box-shadow:0 12px 25px rgba(0,0,0,.18);
+
+
+}
+
+
+
+
+
+.info-card h3{
+
+
+font-size:21px;
+
+
+color:#E87500;
+
+
+margin-bottom:15px;
+
+
+}
+
+
+
+
+
+.info-card p{
+
+
+font-size:15px;
+
+
+line-height:1.7;
+
+
+color:#555;
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+        INFORMACIÓN INTERNA
+========================= */
+
+
+.detalle{
+
+
+max-width:950px;
+
+
+margin:50px auto;
+
+
+background:white;
+
+
+padding:40px;
+
+
+border-radius:20px;
+
+
+border-left:8px solid #E87500;
+
+
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+
+}
+
+
+
+
+
+.detalle h2{
+
+
+text-align:left;
+
+
+color:#E87500;
+
+
+font-size:30px;
+
+
+margin-bottom:25px;
+
+
+}
+
+
+
+
+
+.detalle h3{
+
+
+margin-top:25px;
+
+
+margin-bottom:15px;
+
+
+color:#333;
+
+
+font-size:21px;
+
+
+}
+
+
+
+
+
+.detalle p{
+
+
+font-size:16px;
+
+
+line-height:1.8;
+
+
+color:#555;
+
+
+}
+
+
+
+
+
+.detalle ul{
+
+
+padding-left:30px;
+
+
+line-height:2;
+
+
+font-size:16px;
+
+
+}
+
+/* =========================
+        FLUJO DE PROCESOS
+========================= */
+
+
+.flujo{
+
+
+display:flex;
+
+
+flex-direction:column;
+
+
+align-items:center;
+
+
+gap:18px;
+
+
+margin-top:30px;
+
+
+}
+
+
+
+
+
+.flujo div:not(.flecha){
+
+
+background:white;
+
+
+width:380px;
+
+
+padding:22px;
+
+
+text-align:center;
+
+
+border-radius:15px;
+
+
+border-left:6px solid #E87500;
+
+
+box-shadow:0 8px 20px rgba(0,0,0,.12);
+
+
+font-size:16px;
+
+
+font-weight:600;
+
+
+line-height:1.5;
+
+
+}
+
+
+
+
+
+.flecha{
+
+
+font-size:32px;
+
+
+color:#E87500;
+
+
+font-weight:bold;
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+        PÁGINAS INTERNAS
+========================= */
+
+
+.pagina-contenido{
+
+
+max-width:1000px;
+
+
+margin:50px auto;
+
+
+background:white;
+
+
+padding:45px;
+
+
+border-radius:20px;
+
+
+box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+
+}
+
+
+
+
+
+.pagina-contenido h1{
+
+
+text-align:center;
+
+
+color:#E87500;
+
+
+font-size:35px;
+
+
+margin-bottom:30px;
+
+
+}
+
+
+
+
+
+.pagina-contenido h2{
+
+
+text-align:left;
+
+
+font-size:25px;
+
+
+margin-top:30px;
+
+
+}
+
+
+
+
+
+.pagina-contenido h3{
+
+
+color:#E87500;
+
+
+margin-top:25px;
+
+
+}
+
+
+
+
+
+.pagina-contenido p{
+
+
+font-size:16px;
+
+
+line-height:1.9;
+
+
+color:#555;
+
+
+}
+
+
+
+
+
+.pagina-contenido ul{
+
+
+padding-left:30px;
+
+
+line-height:2;
+
+
+color:#555;
+
+
+}
+
+
+
+
+
+.referencia{
+
+
+margin-top:30px;
+
+
+padding:20px;
+
+
+background:#fff3e6;
+
+
+border-radius:12px;
+
+
+border-left:5px solid #E87500;
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+        FOOTER
+========================= */
+
+
+footer{
+
+
+background:#222;
+
+
+color:white;
+
+
+text-align:center;
+
+
+padding:30px;
+
+
+font-size:14px;
+
+
+line-height:2;
+
+
+}
+
+
+
+
+
+
+
+/* =========================
+        RESPONSIVE
+========================= */
+
+
+@media(max-width:1200px){
+
+
+.contenedor{
+
+
+grid-template-columns:repeat(2,320px);
+
+
+}
+
+
+
+}
+
+
+
+
+
+@media(max-width:750px){
+
+
+
+.hero h1{
+
+
+font-size:30px;
+
+
+}
+
+
+
+
+
+.hero p{
+
+
+font-size:15px;
+
+
+}
+
+
+
+
+
+.menu{
+
+
+flex-direction:column;
+
+
+align-items:center;
+
+
+gap:20px;
+
+
+}
+
+
+
+
+
+section{
+
+
+padding:45px 20px;
+
+
+}
+
+
+
+
+
+.contenedor{
+
+
+grid-template-columns:1fr;
+
+
+}
+
+
+
+
+
+.tarjeta{
+
+
+width:90%;
+
+
+margin:auto;
+
+
+}
+
+
+
+
+
+.info-card{
+
+
+width:90%;
+
+
+}
+
+
+
+
+
+.flujo div:not(.flecha){
+
+
+width:90%;
+
+
+}
+
+
+
+
+
+.pagina-contenido{
+
+
+width:90%;
+
+
+padding:25px;
+
+
+}
+
+
+
+}
+
